@@ -1,0 +1,16 @@
+seed: 42
+device: cpu
+d_model: 128
+num_heads: 4
+ffn_dim: 512
+num_layers: 3
+dropout: 0.1
+batch_size: 32
+epochs: 5
+lr: 1e-4
+history_window: 168
+horizon: 24
+train_size: 800
+val_size: 100
+test_size: 100
+save_path: outputs/checkpoint_demo.pth
